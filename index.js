@@ -11,7 +11,7 @@ const client = new Client({
 });
 
 // CONFIGURACIÓN: Reemplaza esto con el ID real del canal de texto "trampa"
-const TARGET_CHANNEL_ID = '1520442558457712904'; 
+const TARGET_CHANNEL_ID = '661983222649061386'; 
 
 client.once('ready', () => {
     console.log(`[ONLINE] Bot conectado exitosamente como ${client.user.tag}`);
